@@ -1782,10 +1782,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795370043,
-        "narHash": "sha256-s/0jq8usZtLVOolYBwmyUmd3JsfAu7w3FU+a0dgMqSY=",
+        "lastModified": 1795502373,
+        "narHash": "sha256-CiSQ3/bsP5gXG2SQzOgwhqwl9MkBRhQQqJd3YmpaYL4=",
         "ref": "nixos-26.05",
-        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
+        "rev": "5b31ff946309736077f0c4ee23bb85d0a0a1c181",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/nixpkgs"
@@ -3152,11 +3152,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1795813627,
-        "narHash": "sha256-8OGV6Fptby5PN/sbOlIFIrZ4ePvoV5Nn5M23jMD9zQY=",
+        "lastModified": 1795860080,
+        "narHash": "sha256-xz9w9nApE1heD2X9oMEdLbeJ7LShyafo8p1hNPRfcos=",
         "ref": "release-26.05",
-        "rev": "7a24ad545c0cafd2780d9f72dac0b826156c39b8",
-        "revCount": 952,
+        "rev": "5e9e630840d22cee0a91032d30a7e542a6700d9e",
+        "revCount": 955,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -3172,10 +3172,10 @@
         "xinux-lib": "xinux-lib_9"
       },
       "locked": {
-        "lastModified": 1794397360,
-        "narHash": "sha256-GtxFrxT3qrIZUWI24MxdJtsLyI/5EtCHKoZ7k4my8sM=",
+        "lastModified": 1795858446,
+        "narHash": "sha256-8FUb/M27KuCZxeHtx8dT5HsRbX98iSop1l1zkQNa+sg=",
         "ref": "main",
-        "rev": "e441de7348eb99302b8ad0352d939dfd952f09f4",
+        "rev": "baeff70d61d8b8b5414105eb161348f3339c4e85",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/settings"
@@ -3235,10 +3235,10 @@
         "nixpkgs": "nixpkgs_15"
       },
       "locked": {
-        "lastModified": 1795802018,
-        "narHash": "sha256-VOYmjnE6Ky9MbAZqJ5LGwnpO1vhRJU5x2iPpwpWvKbY=",
+        "lastModified": 1795828330,
+        "narHash": "sha256-MmyZZi9QR+5lxOsTdveDNNaf6OaIid0KbKyk3uB43eg=",
         "ref": "refs/heads/main",
-        "rev": "1b4434a8a6751b8a7eb4dd695ee5f645870acf99",
+        "rev": "13e1ec4db3211a48e86665318d6e7732431d6093",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
