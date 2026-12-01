@@ -14,10 +14,10 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794424204,
-        "narHash": "sha256-T7WQ3yqqkEyTric9XNRHNfsHhw39jYVSLv7QhSD+avQ=",
+        "lastModified": 1796063232,
+        "narHash": "sha256-UGBARfyAqCQvk03iwCI/ggFlwtpkq+4s/eIrNWTGaNQ=",
         "ref": "refs/heads/main",
-        "rev": "0968049e240f2eed9a3e3ee92bc3e06ca41d9b96",
+        "rev": "275cbef41d3967377bb8a7c8074ef0469141f4f4",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/aagl-gtk-on-nix"
@@ -113,10 +113,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794575595,
-        "narHash": "sha256-iBaFyGv6zOET3p4Qnzchycndtu/ViLsTbWkAoVxoChM=",
+        "lastModified": 1796059792,
+        "narHash": "sha256-+h7mmF4xbJeMqQRgxlZvDtnFmP4paAqgj4lGWJZh7to=",
         "ref": "main",
-        "rev": "bca0f9c59116b5649306334fc72237c5c7b24eab",
+        "rev": "83384bb802fc2712d9c0883f5fbd33ffbc9d440c",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/e-imzo-manager"
@@ -1088,10 +1088,10 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "ref": "nixos-unstable",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/nixpkgs"
@@ -1756,11 +1756,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1795954024,
-        "narHash": "sha256-/o6geUKKfyt+ptRdsIbNVBHlsvQpHfjbrf1dORRQljg=",
+        "lastModified": 1796079640,
+        "narHash": "sha256-7qRox5WsVYsjSfDKfLX03DP5E/iOsGcshBXH2kra0Hg=",
         "ref": "main",
-        "rev": "9b51830c413be109119b71331a6648e656a2a078",
-        "revCount": 1077,
+        "rev": "0702b8079288a837d6cd5c56fc5073fe9ff325a0",
+        "revCount": 1083,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -1860,10 +1860,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795908903,
-        "narHash": "sha256-NBAj12UPxwCzkGSbiAuIxVtQHJHPrgtuXhfHZwIU1HM=",
+        "lastModified": 1796061361,
+        "narHash": "sha256-XmQRYmCd22MpWiwyFtuuDJuar4nennR0AlRgAdznQgQ=",
         "ref": "refs/heads/main",
-        "rev": "ed08e41d9a627fa6cf1152533ce68bc396a9b984",
+        "rev": "c7698fe8722342121891fa6a6ac1353264304075",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
