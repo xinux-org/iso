@@ -45,10 +45,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796430001,
-        "narHash": "sha256-eICOYuuZVFOFyuw5u1Qocmi6vr28X+A7cjqOlCdOQeE=",
+        "lastModified": 1796709524,
+        "narHash": "sha256-fMlDtn502IUZSeyjFfd4O1k4pmSBRmdGeDK1IGZatAg=",
         "ref": "master",
-        "rev": "51547019bd1763a699d58094eb390b00958a25a9",
+        "rev": "b99bd631a41cd2a3fed010a305826ade1b664b72",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/nix-cachyos-kernel"
@@ -1756,11 +1756,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1796666878,
-        "narHash": "sha256-kl2KwazYHK5VSf8yarmljxEm/DgSOxKLuXkERy+2cMk=",
+        "lastModified": 1796756441,
+        "narHash": "sha256-6jeULrMjtml7NHZckQ/Manr7aYeY3TIkGKGQ6x6IKl0=",
         "ref": "main",
-        "rev": "7d27e9cfb3cb76458d7bdece384dcc6ae522aea5",
-        "revCount": 1088,
+        "rev": "4c26dc91069cc3fa810b2abaddb1449c2df86dee",
+        "revCount": 1091,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -1860,10 +1860,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796646410,
-        "narHash": "sha256-QhWB7NEePvmSVMjOca6+cJ2uPwyeornal205URIovYI=",
+        "lastModified": 1796738409,
+        "narHash": "sha256-W2EdTtRl2lGcjJMpoeQt/pKBxAChXE6fsBy/qGQzibE=",
         "ref": "refs/heads/main",
-        "rev": "10dbd3781f1b91e97444e0483947843763ca8e39",
+        "rev": "e1811ea54ee4669df8333b48b3c5f147e981833c",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
