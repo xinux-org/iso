@@ -1782,10 +1782,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797455030,
-        "narHash": "sha256-Hfj9Ae0p9fi2b+O5NY3ohlPrzF4oZhR4WtuWeVP8AvY=",
+        "lastModified": 1797616968,
+        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
         "ref": "nixos-26.05",
-        "rev": "5d67bbb77f884d1241d78cc7037efa20762c5294",
+        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/nixpkgs"
@@ -3152,11 +3152,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1797681814,
-        "narHash": "sha256-hYl7T96yJCus0okNLV4t+YP0P1fopJIT/QipZkHDrBQ=",
+        "lastModified": 1797726544,
+        "narHash": "sha256-wBhF15bVqmIIAExq0dA8vsEkEBgfzXO4gQJfgnQN6bs=",
         "ref": "release-26.05",
-        "rev": "3479443520a28a990b24002f66dd87f3310fa0dd",
-        "revCount": 994,
+        "rev": "17041cb6115b9afeab5f9ea184cf7ca188c525f2",
+        "revCount": 997,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -3174,7 +3174,7 @@
       "locked": {
         "lastModified": 1795858446,
         "narHash": "sha256-8FUb/M27KuCZxeHtx8dT5HsRbX98iSop1l1zkQNa+sg=",
-        "ref": "HEAD",
+        "ref": "refs/heads/main",
         "rev": "baeff70d61d8b8b5414105eb161348f3339c4e85",
         "shallow": true,
         "type": "git",
@@ -3235,10 +3235,10 @@
         "nixpkgs": "nixpkgs_15"
       },
       "locked": {
-        "lastModified": 1797653390,
-        "narHash": "sha256-mJpY8usW1BSEApaM87T8qPTCXXkeQBxUvCUh9eKEnhg=",
+        "lastModified": 1797694948,
+        "narHash": "sha256-al4wL+1zoTAuaikOXM4fCxU01U4uaFD/6Rdy9Lca+tk=",
         "ref": "refs/heads/main",
-        "rev": "1c7bcb5438d054a4b617b4ec66243a1f74fa1b20",
+        "rev": "f4df68259f265513ade93948c1e44b99947a1b13",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
