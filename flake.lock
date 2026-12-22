@@ -90,6 +90,31 @@
         "type": "github"
       }
     },
+    "crash": {
+      "inputs": {
+        "flake-parts": [
+          "relago",
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "relago",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795976285,
+        "narHash": "sha256-mfPWgNBN4zWVDKGN62f9WjHXtSjYjfXjEb0cj72Uz7Q=",
+        "ref": "refs/heads/main",
+        "rev": "620d0e209527cff4981de50b31e24a70fd3c40ba",
+        "revCount": 12,
+        "type": "git",
+        "url": "https://git.oss.uzinfocom.uz/xinux/crash"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.oss.uzinfocom.uz/xinux/crash"
+      }
+    },
     "e-imzo-manager": {
       "inputs": {
         "git-hooks": [
@@ -1154,22 +1179,23 @@
     "relago": {
       "inputs": {
         "crane": "crane",
+        "crash": "crash",
         "flake-parts": "flake-parts_2",
         "git-hooks-nix": "git-hooks-nix",
         "nixpkgs": "nixpkgs_4",
         "treefmt-nix": "treefmt-nix_3"
       },
       "locked": {
-        "lastModified": 1795900252,
-        "narHash": "sha256-BiflU7eMtQfWMoU0+s3el3pO32+QqEiB/CqRrT13WhA=",
-        "ref": "main",
-        "rev": "20401f0cb7d1b1135912285bc259eb606e081a94",
-        "revCount": 71,
+        "lastModified": 1797968242,
+        "narHash": "sha256-LOd3n9fmBHgpp39pYn8eom9m5AmYRp3AFURKZLq89nM=",
+        "ref": "introduce-daemon-redesign",
+        "rev": "f2383fcc15b1a6f930a67d4c0f2605e5ff3861bd",
+        "revCount": 139,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/relago"
       },
       "original": {
-        "ref": "main",
+        "ref": "introduce-daemon-redesign",
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/relago"
       }

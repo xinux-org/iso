@@ -24,7 +24,7 @@
       flake = false;
     };
     # Bug reporter for Xinux
-    relago.url = "git+https://git.oss.uzinfocom.uz/xinux/relago?ref=main";
+    relago.url = "git+https://git.oss.uzinfocom.uz/xinux/relago?ref=introduce-daemon-redesign";
   };
 
   outputs =
