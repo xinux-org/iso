@@ -52,10 +52,10 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1797712870,
-        "narHash": "sha256-sU8q6oYL6OP97LaX0pifdPN421wntTiNghNd+PYyA8o=",
+        "lastModified": 1797978802,
+        "narHash": "sha256-bw2ZUPLhIS1qK347hxzJED/LCZLrJV8zZ0DmY5VEcMk=",
         "ref": "master",
-        "rev": "c2cd0f8905daa90e9baa3bd8dd93be8a82355573",
+        "rev": "1e39e1a21e2e6452cf797b305929956fce6b8779",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/nix-cachyos-kernel"
@@ -1782,10 +1782,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797783218,
-        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
+        "lastModified": 1797892221,
+        "narHash": "sha256-prwHy0C0QfNuCFloU3kYw4FWSNToAoMHHJ2wrAoMJSw=",
         "ref": "nixos-26.05",
-        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
+        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/nixpkgs"
@@ -2139,11 +2139,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1797663613,
-        "narHash": "sha256-9jjnD44CEUNjsmiDa2a8KeN1Z9ZrAhy3U7OP/SA0Aro=",
+        "lastModified": 1797958690,
+        "narHash": "sha256-2pJhkEkZ3Pz6KNF1GfdcaPlzGO0WbijWihMIXruUTkY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "65f9a5f6d425dbe305d68d05b38ed47e2d852511",
+        "rev": "ffe81c1c3387509a8f9d2062a62847df3b723caf",
         "type": "github"
       },
       "original": {
@@ -3152,11 +3152,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1797948981,
-        "narHash": "sha256-vwVxd9r2mCqmu0qHctthM36h1ohaWQFymW2qKeKSg1M=",
+        "lastModified": 1798038064,
+        "narHash": "sha256-sWSO7t3jaV8E0VsqezeSAMn0aB3CoWmZSSA7aEFHc6M=",
         "ref": "release-26.05",
-        "rev": "6f17f18a30737aba9ab5b39ada5fdc19aa23f274",
-        "revCount": 1003,
+        "rev": "dc9b9869a624493ec513e2576233d6d46f5e24e1",
+        "revCount": 1007,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -3235,10 +3235,10 @@
         "nixpkgs": "nixpkgs_15"
       },
       "locked": {
-        "lastModified": 1797908987,
-        "narHash": "sha256-2lN7wGUmg+bA0wniS91M5vK3kNhb2verflXTsNDQReU=",
+        "lastModified": 1798002116,
+        "narHash": "sha256-9jW0w9zu8jpfkimW4lPRvefMLYd8xzh6ZC0Ci0JNBMw=",
         "ref": "refs/heads/main",
-        "rev": "58d2fbe5a74142e9e6cd1911bd664c87b3d82033",
+        "rev": "cb75f999cdc39fb1640c4fb54b7c70ca580adf2e",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
