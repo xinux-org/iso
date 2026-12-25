@@ -3152,11 +3152,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1798038064,
-        "narHash": "sha256-sWSO7t3jaV8E0VsqezeSAMn0aB3CoWmZSSA7aEFHc6M=",
+        "lastModified": 1798135247,
+        "narHash": "sha256-4l/yeZ/mlp3lenY98JFHbc+LExPp5r0aB+WtOSk7vwI=",
         "ref": "release-26.05",
-        "rev": "dc9b9869a624493ec513e2576233d6d46f5e24e1",
-        "revCount": 1007,
+        "rev": "f4852c38120f5404462a621aac7e1b75889d5182",
+        "revCount": 1010,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -3235,10 +3235,10 @@
         "nixpkgs": "nixpkgs_15"
       },
       "locked": {
-        "lastModified": 1798002116,
-        "narHash": "sha256-9jW0w9zu8jpfkimW4lPRvefMLYd8xzh6ZC0Ci0JNBMw=",
+        "lastModified": 1798123618,
+        "narHash": "sha256-98XLyk/pMRWQTxp8QLXclya7BVyh93wDihsD/ldkYVE=",
         "ref": "refs/heads/main",
-        "rev": "cb75f999cdc39fb1640c4fb54b7c70ca580adf2e",
+        "rev": "69251743bd1dba9b347f2017d9c5d43ec271854f",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
