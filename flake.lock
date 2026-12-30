@@ -7,10 +7,10 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797798773,
-        "narHash": "sha256-yllXrwH8BOlVQxUt1PUXD0nKtuc3taTU8+OtQaATovg=",
+        "lastModified": 1798468726,
+        "narHash": "sha256-CGXQUvIrmnB8VPoXWUJahAeAbCPJEjKptKJrW2QC3rQ=",
         "ref": "refs/heads/main",
-        "rev": "51971b0c2f081f6a9c172ce5fc343ecc430ea370",
+        "rev": "01a6c7921a1cb2c1cc999d180f2598b3c41c1219",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/aagl-gtk-on-nix"
@@ -3152,11 +3152,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1798456842,
-        "narHash": "sha256-LS3IpbU67vQxbpnEfYzeELFZFQyRcUCUKTe0+ezirHo=",
+        "lastModified": 1798507307,
+        "narHash": "sha256-SOfvlPa56eyqZ8a5U/ms8j4hVGWNKFAeWkvA9KDtknM=",
         "ref": "release-26.05",
-        "rev": "688161fcbc677d2d2e40eaaf75fc8fb9cc3ca725",
-        "revCount": 1015,
+        "rev": "800d6f32e7f0fef30d7b1ab9e914faba48f7ae57",
+        "revCount": 1016,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
