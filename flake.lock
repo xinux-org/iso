@@ -1340,11 +1340,11 @@
         "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
-        "lastModified": 1798529042,
-        "narHash": "sha256-QofbN5RpgLG/dSKvk1Dt+1JMW746vCvoZcQUHRpj7jk=",
+        "lastModified": 1798643235,
+        "narHash": "sha256-RYVZFEN1GozZ5f9bPDjSOQproi2HuqBOHegwUSofUTQ=",
         "ref": "main",
-        "rev": "54e7c0edbe1e688e486a535a993f4ed7e898c3fc",
-        "revCount": 448,
+        "rev": "c979a40b10ada0ed54970491fe2f3e6c3842a4a4",
+        "revCount": 450,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/xeonitte"
       },
