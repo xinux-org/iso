@@ -18,6 +18,8 @@ pkgs.testers.runNixOSTest {
         xeonitte.nixosModules.xeonitte
         xinux-modules.nixosModules.meta
       ];
+
+      nixpkgs.config.allowUnfree = true;
     };
 
   node = {
