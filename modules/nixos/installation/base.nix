@@ -44,9 +44,6 @@ in
     image.baseName = lib.mkForce xinuxBaseName;
   };
 
-  # Allow unfree packages
-  nixpkgs.config.allowUnfree = true;
-
   # Reasonable Defaults
   nix = {
     settings = {
@@ -56,7 +53,7 @@ in
         "pipe-operators"
       ];
       substituters = [
-        "https://cache.xinux.uz/?priority=0"
+        "https://cache.xinux.uz?priority=0"
       ];
       trusted-public-keys = lib.mkBefore [
         "cache.xinux.uz:BXCrtqejFjWzWEB9YuGB7X2MV4ttBur1N8BkwQRdH+0="
