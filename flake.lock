@@ -1364,11 +1364,11 @@
         "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
-        "lastModified": 1798645845,
-        "narHash": "sha256-U9GkRYB9HaN4mZi/9nbTj++P79M9aXWM40mfGaEBlBU=",
+        "lastModified": 1798708830,
+        "narHash": "sha256-S1BkiRNv97a1sX8Tm1iuL4D0JPTnx2BQbGleCgn3wOs=",
         "ref": "main",
-        "rev": "c0f73ded1a1efec6837f574702f216fd13e587c5",
-        "revCount": 451,
+        "rev": "d9023bc4fb7ef225460ceab87c9681b033a3a038",
+        "revCount": 452,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/xeonitte"
       },
@@ -1583,11 +1583,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1798594137,
-        "narHash": "sha256-CIBdvROgIRLZfUj/gMfJxIjSMtUSS+sVg8K5bp3a5rw=",
+        "lastModified": 1798678829,
+        "narHash": "sha256-z7AlVO7kTMSmEBAtpl714S3W9Xb0LKUxAhWXmizNtG0=",
         "ref": "main",
-        "rev": "1963c7e57a37a650413614c1b032b41db3ef22e1",
-        "revCount": 1102,
+        "rev": "33c64a7847b0dcedd8ab4304c0bdf19b3e4548d9",
+        "revCount": 1103,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
@@ -1687,10 +1687,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1798444664,
-        "narHash": "sha256-6A6taTouYtyB6iraxAhXvph37ZFPb1MfM7+GJzTbKDo=",
+        "lastModified": 1798616813,
+        "narHash": "sha256-XcTBkv2VI4L+qmMqvVLLXIBwFjWL0MKK7fzDYXGXEbs=",
         "ref": "refs/heads/main",
-        "rev": "9239ea01dc0f5a652df6a1e3119df34112a11c63",
+        "rev": "0bc97d1ec31598634408af5851eb78158e146799",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
