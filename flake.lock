@@ -3152,11 +3152,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1798678836,
-        "narHash": "sha256-NO0P2jjLs4z9y/CLkeYQqXnxmY4AR9PXc2lEeXO2D5g=",
+        "lastModified": 1798767160,
+        "narHash": "sha256-u1TKMgt0kK+nSQjmI1cpBLB0OL2qcUOlx16Buwu6Rdw=",
         "ref": "release-26.05",
-        "rev": "87dc98fda88b3057923b5757b08bb83c7cdd66aa",
-        "revCount": 1018,
+        "rev": "66d531061836450fdbc8cc6097c4afd3ac0e487b",
+        "revCount": 1019,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"
       },
